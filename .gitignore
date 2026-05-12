@@ -1,0 +1,37 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+rendering_server/temp_data/
+rendering_server/libs/SadTalker/.git
+rendering_server/libs/Wav2Lip/.git
+
+# Build/Dist
+dist/
+build/
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Audio/Video (Large generated files)
+client/public/audio/speech_*
+client/public/videos/aura_*
